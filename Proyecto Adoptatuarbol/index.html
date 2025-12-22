@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta name="author" content="Claudia Bettancourt">
+    <meta name="email" content="claudia.bettancourt@gmail.com">
+    <title>AdoptaTuÁrbol</title>
+    <link rel="stylesheet" href="./static/css/style.css">
+</head>
+
+<body>
+
+    <!-- Banner superior de la página -->
+    <header class="banner">
+        <!-- Texto dentro del banner, centrado -->
+        <p class="banner-subtitulo">Tu plataforma favorita de adopción de árboles</p>
+    </header>
+
+    <!-- Sección del título principal y los botones  -->
+    <section class="header-body">
+        <!-- Título con colores, un color por cada palabra -->
+        <h1 class="banner-titulo">
+            <span class="verde-oscuro">Adopta</span><span class="verde-medio">Tu</span><span class="verde-claro">Árbol</span>
+        </h1>
+
+        <!-- Botones principales al lado derecho del título -->
+        <div class="botones-header">
+            <!-- Botón para ir a la sección de adopción -->
+            <button class="btn-adoptar">Adoptar</button>
+            <!-- Botón para abrir la ventana de donación -->
+            <button class="btn-donar" id="boton-donar">Donar</button>
+        </div>
+    </section>
+
+    <!-- Línea divisoria que separa el título de la sección de árboles -->
+    <div class="linea-divisoria"></div>
+
+    <!-- Sección que muestra el tipo de árboles que se están viendo y el selector -->
+    <section class="mostrando-contenedor">
+        <!-- Texto que indica qué categoría se está mostrando -->
+        <span class="texto-mostrando">Mostrando: Todos los Árboles</span>
+
+        <!-- Selector que se despliega para seleccionar árboles -->
+        <div class="selector-arboles">
+            <!-- Texto del selector -->
+            <span>Todos los Árboles</span>
+            <!-- Flecha para indicar que es un menú desplegable -->
+            <span class="flecha">▼</span>
+
+            <!-- Opciones de Árboles dentro del selector  -->
+            <div class="opciones-selector" id="opcionesSelector">
+                <div data-cat="Todos los Árboles">Todos los Árboles</div>
+                <div data-cat="Árboles Frutales">Árboles Frutales</div>
+                <div data-cat="Árboles de Flores">Árboles de Flores</div>
+                <div data-cat="Árboles Ornamentales">Árboles Ornamentales</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contenedor principal de las tarjetas de árboles -->
+    <main class="tarjetas-contenedor">
+
+        <!-- Cada tarjeta representa un árbol disponible para adopción -->
+
+        <article class="tarjeta">
+            <!-- Imagen del árbol -->
+            <img src="./static/images/alamo.jpg" alt="Álamo">
+            <!-- Información del árbol -->
+            <div class="contenido-tarjeta">
+                <h3 class="nombre-arbol">Álamo</h3>
+                <p class="descripcion-arbol">Árbol caducifolio, de hojas anchas y con largos pecíolos.</p>
+            </div>
+            <!-- Botón para adoptar este árbol -->
+            <button class="btn-adoptar-tarjeta">Adoptar</button>
+        </article>
+
+        <article class="tarjeta">
+            <img src="./static/images/fresno.jpg" alt="Fresno">
+            <div class="contenido-tarjeta">
+                <h3>Fresno</h3>
+                <p class="descripcion-arbol">Árbol con tronco recto y cilíndrico, con amplia copa.</p>
+            </div>
+            <button class="btn-adoptar-tarjeta">Adoptar</button>
+        </article>
+
+        <article class="tarjeta">
+            <img src="./static/images/pino.jpg" alt="Pino">
+            <div class="contenido-tarjeta">
+                <h3>Pino</h3>
+                <p class="descripcion-arbol">Árbol de la familia de las abietáceas, de tronco elevado, recto.</p>
+            </div>
+            <button class="btn-adoptar-tarjeta">Adoptar</button>
+        </article>
+
+        <article class="tarjeta">
+            <img src="./static/images/jacaranda.jpg" alt="Jacaranda">
+            <div class="contenido-tarjeta">
+                <h3>Jacaranda</h3>
+                <p class="descripcion-arbol">Árbol de copa extendida y redondeada con flores moradas.</p>
+            </div>
+            <button class="btn-adoptar-tarjeta">Adoptar</button>
+        </article>
+
+    </main>
+
+    <!-- Footer de la página con información de contacto y enlaces -->
+    <footer class="footer">
+
+        <!-- Columna 1: Dirección y contacto -->
+        <div class="footer-col direccion">
+            <h3 class="footer-titulo-blanco">Contáctanos</h3>
+            <p>Av. Principal #123</p>
+            <p>Ciudad Palma, 10000</p>
+            <p>Chile</p>
+        </div>
+
+        <!-- Columna 2: Enlaces -->
+        <div class="footer-col enlaces">
+            <p>Inicio</p>
+            <p>Sobre Nosotros</p>
+            <p>Adopta un Árbol</p>
+        </div>
+
+        <!-- Columna 3: Otros enlaces -->
+        <div class="footer-col enlaces">
+            <p>Contacto</p>
+            <p>Patrocinadores</p>
+            <p>Proyectos</p>
+        </div>
+
+        <!-- Columna 4: Suscripción  -->
+        <div class="footer-col suscripcion">
+            <h3 class="footer-titulo-blanco">Suscríbete</h3>
+            <div class="suscripcion-caja">
+                <input type="email" class="suscripcion-input" placeholder="usuario@correo.com">
+                <button class="suscripcion-btn">Enviar</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de donación que se muestra cuando el usuario hace click en "Donar" -->
+    <div id="modal-donar" class="modal-donar">
+        <div class="modal-contenido">
+            <h2 class="modal-titulo">This page says</h2>
+            <p class="modal-mensaje">¡Gracias por donar a AdoptaTuÁrbol!</p>
+            <button id="btn-modal-ok" class="modal-ok">Ok</button>
+        </div>
+    </div>
+
+    <!-- Enlace al archivo JavaScript principal -->
+    <script src="./static/js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,2 @@
+Examen de certificación – Intento 1 / Adopta tu Arbol
+La tarea que se me solicitó es reproducir la captura de pantalla proporcionada utilizando HTML, CSS y JavaScript y hacer una bonita página de adopción de árboles, utilizando también el video de ejemplo para hacer la página dinámica e interactiva.
